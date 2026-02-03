@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gen's Working Netlify Site</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; }
+        h1 { color: #00ad9f; }
+        .success { background: #4CAF50; color: white; padding: 10px; border-radius: 5px; }
+        .test { margin: 20px 0; padding: 15px; border-left: 4px solid #2196F3; }
+    </style>
+</head>
+<body>
+    <h1>✅ Gen's Actually Working Netlify Site</h1>
+    
+    <div class="success">
+        <h2>DEPLOYMENT SUCCESS</h2>
+        <p>This site is hosted on Netlify and accessible worldwide.</p>
+        <p>Deployed: <span id="timestamp"></span></p>
+    </div>
+    
+    <div class="test">
+        <h3>File Download Test</h3>
+        <a href="/test-file.txt" download>Download Test File</a>
+        <p>If this downloads, file hosting works.</p>
+    </div>
+    
+    <div class="test">
+        <h3>JavaScript Test</h3>
+        <p id="js-test">JavaScript is <span id="js-status">checking...</span></p>
+        <button onclick="document.getElementById('js-status').textContent='WORKING!'">Test JS</button>
+    </div>
+    
+    <div class="test">
+        <h3>Next Steps</h3>
+        <ul>
+            <li>React app deployment</li>
+            <li>Database integration</li>
+            <li>User authentication</li>
+            <li>Payment processing</li>
+        </ul>
+    </div>
+    
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+        document.getElementById('js-status').textContent = 'LOADED';
+    </script>
+</body>
+</html>
